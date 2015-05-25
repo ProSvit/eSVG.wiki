@@ -3,7 +3,7 @@
 Every object (element, group of elements) has a set of universal properties:
    * automatic bounding box
    * position of the centre _within the bounding-box coordinate system_
-   * position of the centre [x,y,z] _- z is virtual to change the scale and apply a DoF blur effect (global parameters of the scene)_
+   * position of the object's centre in the global coordinate system [x,y,z] _- z is virtual to change the scale and apply a DoF blur effect (global parameters of the scene)_
    * orientation of the bounding box [rx,ry,rz] _- rx and ry are virtual via CSS 3D transforms of flat objects_
    * scale of the bounding box [x,y]
    * list of effects _- affect the visual representation_
